@@ -7,6 +7,8 @@ A guide for any AI model to learn from, to improve the overall quality of its re
 
 It is the working rulebook of a VRChat creator, opened up for every AI model: how VRChat really behaves, where Unity's traps are, how to write for people, how an AI agent should work to stay cheap and safe, and how to check code nobody on your side wrote. It comes with tested Python tools, example scripts, measured AI costs, and a small study of what five AI models write by default for the same VRChat task, with every sample and every measurement, so anyone can check the claims.
 
+Example World can be found here made **ENTIRELY** by Claude Code using MCP For Unity, Udon Sharp and Python: https://vrchat.com/home/world/wrld_27b6a595-d1c2-43c7-9d14-bdee5ce47697/info
+
 **Author and contact:** https://vixenlicious.carrd.co/
 
 ## What is in it
