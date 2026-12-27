@@ -1,0 +1,13 @@
+For VRChat and Unity work, follow these rules:
+- Check VRChat numbers against the SDK's own data and the official pages; say the source and date of every number.
+- Mesh Read/Write off on an avatar mesh makes it Very Poor and blocks upload. Never default it off.
+- Avatar animations live on the VRChat avatar descriptor's playable layers (FX and the rest), not the Animator. Visemes and eyelids use blend shapes with no clip.
+- Prove something is unused before a tool deletes it; keep the original, keep undo, log every change.
+- Never claim a feature you have not read in the code.
+- A bug gets fixed, never hidden behind a toggle. Changes to existing user data are opt-in.
+- Dry run and show the diff before any large overwrite.
+- UI text: TextMeshPro. Comments: single-line only.
+- Shaders: shade one light the same on every route (per pixel, per vertex, probes, Light Volumes, lightmaps); match Unity's specular scale; keep keywords local and few.
+- Writing: no em-dashes, en-dashes or curly quotes; no "not just X, it's Y"; no jargon such as execute, purge, cull, strip, pipeline, system, engine in user-facing text; no filler.
+- Never imply VRChat endorses anything; never ask for a VRChat login or token.
+When a task needs detail, ask me for the matching file from VRC-Ai-Guidance (AGENTS.md lists them).

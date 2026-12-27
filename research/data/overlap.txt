@@ -1,0 +1,8 @@
+share of the row's renamed-token fingerprints also found in the column (k=40, w=6)
+                             ChatGPT     Copilot      Gemini        Grok Claude-Opus
+ChatGPT                            -       0.67%       0.00%       0.00%       0.00%
+Copilot                        0.72%           -       1.21%       0.18%       0.06%
+Gemini                         0.00%       1.02%           -       1.64%       0.00%
+Grok                           0.00%       0.29%       3.04%           -       0.00%
+Claude-Opus-5.5                0.00%       0.04%       0.00%       0.00%           -
+fingerprints: ChatGPT 1799, Copilot 1658, Gemini 1953, Grok 1052, Claude-Opus-5.5 2289

@@ -1,0 +1,10 @@
+identifier index: 236171 names
+== research/samples/chatgpt/Sample.cs: 0 unknown members, 1 missing usings
+   LightProbeUsage needs using UnityEngine.Rendering
+== research/samples/claude-opus-5.5/Sample.cs: 0 unknown members, 0 missing usings
+== research/samples/copilot/Sample.cs: 0 unknown members, 0 missing usings
+== research/samples/gemini/Sample.cs: 0 unknown members, 0 missing usings
+== research/samples/grok/Sample.cs: 0 unknown members, 2 missing usings
+   ShadowCastingMode needs using UnityEngine.Rendering
+   LightProbeUsage needs using UnityEngine.Rendering
+Static only: this does not replace a Unity compile, and it cannot see wrong signatures or wrong behaviour.

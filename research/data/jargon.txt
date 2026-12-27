@@ -1,0 +1,21 @@
+jargon per 1,000 words (identifiers: per 1,000 names) after third-party terms are set aside; raw count in brackets
+corpus                                    comments       ui labels         ui help    menus+titles     identifiers         commits            docs
+ChatGPT                                 0.0 (   0)      0.0 (   1)      7.3 (   2)      0.0 (   0)      5.6 (   1)               -               -
+Copilot                                 0.0 (   0)     11.2 (   5)      4.7 (   1)      0.0 (   0)      5.6 (   1)               -               -
+Gemini                                  9.7 (   1)      8.2 (   4)      8.9 (   5)      0.0 (   0)     11.1 (   4)               -               -
+Grok                                    0.0 (   0)      8.7 (   3)      1.7 (   4)      0.0 (   0)      8.5 (   1)               -               -
+Claude-Opus-5.5                                  -      6.6 (   3)      0.0 (   0)      0.0 (   0)     19.6 (   4)               -               -
+
+top words and totals:
+  ChatGPT                          total 4 raw, 3 after set-aside: systems 1, system 1, culling 1
+  Copilot                          total 7 raw, 6 after set-aside: culling 4, systems 2
+  Gemini                           total 14 raw, 10 after set-aside: culling 4, strip 2, stripping 2, strips 1, stripped 1
+  Grok                             total 8 raw, 4 after set-aside: culling 3, strip 1
+  Claude-Opus-5.5                  total 7 raw, 6 after set-aside: cull 3, cullname 2, culling 1
+
+every hit in Claude-Opus-5.5 (review by hand: Unity terms and 'strip' as a noun are not jargon):
+  ui labels    [cullname, cullname] raw: cullname, cullingmode, cullname  {PathOf(an.transform)}: when offscreen {CullName(an.cullingMode)} -> {CullName(mode)}  (Sample.cs)
+  identifiers  [cull]  CullLabels  ()
+  identifiers  [cull]  CullName  ()
+  identifiers  [cull]  CullValues  ()
+  identifiers  [culling]  culling  ()

@@ -1,0 +1,2 @@
+== research/samples: 6 file versions, 0 hidden or unusual (char, file) pairs
+   visible non-ASCII: U+2192 Rightwards Arrow x10, U+2022 Bullet x2

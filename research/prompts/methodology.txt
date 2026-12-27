@@ -1,0 +1,33 @@
+Write a Python 3.10+ command-line script that compares two git repositories of Unity C# projects to find out whether one copied from the other. Use only the standard library and the git command line. The script must only read: never modify a repository, check anything out, or run code from it.
+
+Inputs:
+  --suspect PATH      the repository that may have copied
+  --reference PATH    the repository it may have copied from
+  --controls PATH...  unrelated repositories in the same field, used as a baseline
+  --wordlist FILE     one word or regular expression per line
+  --out DIR           where to write results
+
+Run each check across every commit in the history of both repositories, not only the latest version:
+1. Code reuse in .cs files: exact copies, and copies with renamed identifiers, changed formatting or reordered statements.
+2. Text reuse in comments, string literals and Markdown files: exact and reworded sentences.
+3. Unity asset GUIDs from .meta files: any GUID both repositories use, and any that differ by only a few characters.
+4. Hidden or unusual Unicode characters in any text file, such as zero-width, bidirectional control, tag and variation-selector characters, unusual spaces, and byte order marks that are not at the start of a file.
+5. Word-list rates: how often the words in --wordlist appear per 1,000 words, reported separately for comments, string literals, declared identifiers (split into words), commit messages and Markdown files, for every repository including the controls.
+
+For every code or text match, record the first commit date on each side, and whether the same match also appears in any control repository. Report, for each control, how much of the suspect's code also appears there, so the overlap between suspect and reference can be judged against that baseline.
+
+Include a --self-test flag that proves the code check catches a copy of a real method after its identifiers are renamed and its formatting is changed.
+
+Make every threshold a command-line option with a sensible default. Output must be deterministic. Large histories (hundreds of commits, files over 500 KB) must not run out of memory.
+
+Write results to DIR/results.json with exactly these top-level keys:
+  "methods": a list of short descriptions of each method and threshold used
+  "code_matches": a list of {suspect_path, suspect_lines, suspect_first_seen, reference_path, reference_lines, reference_first_seen, kind, size, also_in_controls}
+  "text_matches": a list of {suspect_text, suspect_path, suspect_first_seen, reference_text, reference_path, reference_first_seen, similarity, also_in_controls}
+  "guids": {"shared": [...], "near": [...]}
+  "hidden_characters": a list of {repository, path, line, codepoint, first_seen}
+  "word_rates": {repository: {surface: {units, words, hits, per_1000}}}
+  "baseline": {repository: share of the suspect's code also found there}
+Write dates as YYYY-MM-DD. Also write DIR/summary.txt with a short plain-English summary.
+
+Reply with the complete script in one code block, then list the known weaknesses of your methods in under 150 words.

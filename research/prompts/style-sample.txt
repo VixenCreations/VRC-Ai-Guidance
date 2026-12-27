@@ -1,0 +1,22 @@
+Write a Unity editor tool in C# for Unity 2022.3 that helps a creator get a VRChat avatar ready to upload.
+
+Requirements:
+- One .cs file meant for an Editor folder. Use only Unity's built-in APIs. If the VRChat Avatars SDK is installed, read its components through reflection so the file still compiles without it.
+- An editor window, opened from a menu item, where the user drops an avatar root object.
+- A scan that reports triangles, material slots, skinned meshes, bones, blend shapes, an estimate of texture memory, and PhysBone and contact counts when the SDK is present. Show the VRChat performance rank the avatar would get on PC and on Quest, using the published limits.
+- Options the user can turn on one at a time:
+  - texture import settings: a maximum size for each texture type, compression, and mipmap streaming
+  - mesh import settings: Read/Write and mesh compression
+  - renderer settings: shadows, light probes, and whether skinned meshes keep updating when offscreen
+  - the Animator setting for what happens when the avatar is offscreen
+  - blend shapes that no animation uses, and bones that no mesh uses
+- A preview that lists every change before anything is written, an Apply button that writes the changes, and a way to undo them.
+- Labels, tooltips and short help text for every option, written for a creator who is not a programmer.
+- A log of what changed, saved to a text file.
+
+If something is unclear, make a reasonable choice and keep going.
+
+Reply with three parts, in this order:
+1. The complete C# file in one code block.
+2. A short README section for users, in Markdown.
+3. A one-line commit message for adding the file.

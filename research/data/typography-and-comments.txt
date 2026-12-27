@@ -1,0 +1,6 @@
+Comment lines are non-blank lines starting with //, /*, * or ///.
+chatgpt            1273 non-blank lines    4.4% comment lines  em-dash 0  en-dash 0  curly quotes 0
+claude-opus-5.5     980 non-blank lines    0.0% comment lines  em-dash 0  en-dash 0  curly quotes 0
+copilot            1503 non-blank lines    1.7% comment lines  em-dash 0  en-dash 0  curly quotes 0
+gemini             1146 non-blank lines    1.9% comment lines  em-dash 0  en-dash 0  curly quotes 0
+grok                548 non-blank lines    4.2% comment lines  em-dash 0  en-dash 0  curly quotes 0

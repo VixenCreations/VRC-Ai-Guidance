@@ -1,0 +1,9 @@
+  PASS  renamed fingerprints on a renamed, reformatted copy: 100%
+  PASS  exact fingerprints on a renamed, reformatted copy: 0%
+  PASS  API order on the same copy: 100%
+  PASS  reworded sentence scores 0.88, unrelated 0.00
+  PASS  hidden characters found: bidi control, zero-width (start BOM ignored)
+  PASS  near GUID: 2 digits differ
+  PASS  hand-typed GUID spotted
+  PASS  jargon: [['strip'], [], [], ['engine'], []]
+self-test passed
