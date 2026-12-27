@@ -1,5 +1,11 @@
 # VRC-Ai-Guidance
 
+[![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/VixenCreations/VRC-Ai-Guidance/traffic-stats/downloads.json)](https://github.com/VixenCreations/VRC-Ai-Guidance/tree/traffic-stats)
+[![Views](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/VixenCreations/VRC-Ai-Guidance/traffic-stats/views.json)](https://github.com/VixenCreations/VRC-Ai-Guidance/tree/traffic-stats)
+[![Stars](https://img.shields.io/github/stars/VixenCreations/VRC-Ai-Guidance)](https://github.com/VixenCreations/VRC-Ai-Guidance/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/VixenCreations/VRC-Ai-Guidance)](https://github.com/VixenCreations/VRC-Ai-Guidance/commits/main)
+[![License](https://img.shields.io/github/license/VixenCreations/VRC-Ai-Guidance)](LICENSE)
+
 A guide for any AI model to learn from, to improve the overall quality of its research, code, models and shaders for VRChat and Unity.
 
 It is the working rulebook of a VRChat creator, opened up for every AI model: how VRChat really behaves, where Unity's traps are, how to write for people, how an AI agent should work to stay cheap and safe, and how to check code nobody on your side wrote. It comes with tested Python tools, example scripts, measured AI costs, and a small study of what five AI models write by default for the same VRChat task, with every sample and every measurement, so anyone can check the claims.
@@ -12,6 +18,8 @@ It is the working rulebook of a VRChat creator, opened up for every AI model: ho
 AGENTS.md                         always-on rules and the index; read this first
 CLAUDE.md, GEMINI.md              short pointers to AGENTS.md for tools that read these names
 .github/copilot-instructions.md   the same pointer for GitHub Copilot
+.github/FUNDING.yml               the Sponsor button: Patreon, Ko-fi, Gumroad, Jinxxy
+.github/workflows/, scripts/      a daily job that keeps download, view and star counts on the traffic-stats branch, and one that adds the pack's ZIP to each release
 custom-instructions.txt           a short version for the settings box on chat sites
 guidance/
   vrchat/                         platform facts, OSC, ranks, avatar and world creation, every world SDK check and optimization cost, building worlds and in-world games from code, web API, VRChat's own rules, Udon NPCs
@@ -45,7 +53,7 @@ All of them lead to `AGENTS.md`, which holds the rules and says which guidance f
 
 **Chat sites** (ChatGPT, Copilot, Gemini, Grok, Claude): paste `custom-instructions.txt` into the site's custom instructions or personalization settings. Then attach `AGENTS.md` and the one guidance file your task needs, or add them to a project or knowledge space if the site has one.
 
-**Your own project:** copy `AGENTS.md`, the pointer files, `guidance/` and `tools/` into the project root.
+**Your own project:** copy `AGENTS.md`, the pointer files, `guidance/` and `tools/` into the project root. Each release also has the whole pack as one ZIP, under Assets on the [Releases page](https://github.com/VixenCreations/VRC-Ai-Guidance/releases).
 
 Load only what a task needs. Reading every file for a small question wastes the model's context, which is also what it costs: see below.
 
