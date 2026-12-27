@@ -1,9 +1,6 @@
 # VRC-Ai-Guidance
 
-[![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/VixenCreations/VRC-Ai-Guidance/traffic-stats/downloads.json)](https://github.com/VixenCreations/VRC-Ai-Guidance/tree/traffic-stats)
-[![Views](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/VixenCreations/VRC-Ai-Guidance/traffic-stats/views.json)](https://github.com/VixenCreations/VRC-Ai-Guidance/tree/traffic-stats)
 [![Stars](https://img.shields.io/github/stars/VixenCreations/VRC-Ai-Guidance)](https://github.com/VixenCreations/VRC-Ai-Guidance/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/VixenCreations/VRC-Ai-Guidance)](https://github.com/VixenCreations/VRC-Ai-Guidance/commits/main)
 [![License](https://img.shields.io/github/license/VixenCreations/VRC-Ai-Guidance)](LICENSE)
 
 A guide for any AI model to learn from, to improve the overall quality of its research, code, models and shaders for VRChat and Unity.
