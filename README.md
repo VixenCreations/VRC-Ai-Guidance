@@ -2,10 +2,10 @@
 
 The `Traffic stats` workflow on `main` updates this branch once a day. GitHub keeps traffic data for 14 days only, so this branch keeps the history from 14 days before the first run.
 
-- **Downloads:** 1 (git clones 0, release files 1). Downloads of the ZIP from the Code button are not counted: GitHub does not report them.
+- **Downloads:** 3 (git clones 0, release files 3). Downloads of the ZIP from the Code button are not counted: GitHub does not report them.
 - **Views:** 0
 - **Stars:** 0
-- **Last update:** 2026-12-29 (UTC)
+- **Last update:** 2026-12-30 (UTC)
 
 Unique cloners and visitors are GitHub's daily counts added together, so one person on two days counts twice.
 
